@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kahraman Gençlik">
+  <defs>
+    <clipPath id="kg-shield"><path d="M256 36 446 98v148c0 118-80 194-190 236C146 440 66 364 66 246V98Z"/></clipPath>
+  </defs>
+  <path d="M256 36 446 98v148c0 118-80 194-190 236C146 440 66 364 66 246V98Z" fill="#0f6b3a"/>
+  <g clip-path="url(#kg-shield)">
+    <path d="M0 0h512v512H0z" fill="#0f6b3a"/>
+    <path d="M0 96h512v64H0zM0 224h512v64H0zM0 352h512v64H0z" fill="#138046"/>
+    <path d="M66 270h380" stroke="#fff" stroke-width="12" opacity=".9"/>
+    <circle cx="256" cy="270" r="92" fill="none" stroke="#fff" stroke-width="12" opacity=".9"/>
+    <path d="M176 36h160v70H176z" fill="none" stroke="#fff" stroke-width="12" opacity=".9"/>
+  </g>
+  <path d="M256 36 446 98v148c0 118-80 194-190 236C146 440 66 364 66 246V98Z" fill="none" stroke="#fff" stroke-width="18" stroke-linejoin="round"/>
+  <circle cx="256" cy="270" r="58" fill="#fff" stroke="#14181a" stroke-width="8"/>
+  <path d="M256 242l26 19-10 31h-32l-10-31Z" fill="#14181a"/>
+  <path d="M256 212v30M282 261l28-10M272 292l17 24M240 292l-17 24M230 261l-28-10" stroke="#14181a" stroke-width="8" stroke-linecap="round"/>
+  <path d="m256 132 11 23 25 3-18 17 5 25-23-12-23 12 5-25-18-17 25-3Z" fill="#f5c518"/>
+</svg>

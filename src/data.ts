@@ -32,6 +32,14 @@ export const sites: Site[] = [
         tags: ['yazı'],
     },
     {
+        host: 'zerohidz.com/kalender',
+        href: '/kalender/',
+        icon: '/project-icons/kalender.svg',
+        title: 'Kalender',
+        summary: 'Kendi sunucumda çalışan takvim ve görevler. Telefonda tek uygulama, web’de aynısı; her şeye renk, ertelemeye sınır.',
+        tags: ['uygulama', 'android'],
+    },
+    {
         host: 'beg.zerohidz.com',
         icon: '/project-icons/beg.svg',
         title: 'BegController',
@@ -65,6 +73,21 @@ export const sites: Site[] = [
         title: 'Hıfz Defteri',
         summary: 'Hafızlık için günlük ezber ve tekrar planı. Hoca, öğrencisinin defterini salt okunur görür.',
         tags: ['uygulama'],
+        private: true,
+    },
+    {
+        host: 'degerli-kanallar.zerohidz.com',
+        icon: '/project-icons/degerli-kanallar.svg',
+        title: 'Değerli Kanallar',
+        summary: 'Kişi başına değerli YouTube kanalları listesi. Profilini seç, listeye göz at, LibreTube’a aktar.',
+        tags: ['uygulama'],
+    },
+    {
+        host: 'kahraman-genclik.zerohidz.com',
+        icon: '/project-icons/kahraman-genclik.svg',
+        title: 'Kahraman Gençlik',
+        summary: 'Pazar sabahı gençlik buluşmasının servisini planlar: şoför çağrısı, araç ataması, rota ve veli bağlantıları.',
+        tags: ['uygulama', 'android'],
         private: true,
     },
     {
